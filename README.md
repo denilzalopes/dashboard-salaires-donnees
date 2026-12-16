@@ -9,7 +9,6 @@ Ce projet part d'un exercice de la formation Alura (Imersão Dados), qui fournit
 Modifications apportées par rapport à la version de la formation :
 
 - correction d'un bug qui faisait planter l'application quand les filtres ne renvoyaient aucune ligne ;
-- passage de tout le code et de l'interface en français (noms de variables, commentaires, libellés des données) ;
 - ajout de la médiane et du nombre d'observations (les salaires sont très asymétriques, la moyenne seule est trompeuse) ;
 - classements et carte limités aux groupes qui ont un effectif minimum réglable, pour ne pas comparer des médianes calculées sur quelques lignes ;
 - avertissement quand le filtrage laisse moins de 30 observations ;
